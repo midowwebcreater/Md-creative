@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title> Md creative |Miniature Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+
+body{background:#0a0a0a;color:#fff;overflow-x:hidden;}
+
+header{
+position:fixed;width:100%;background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);z-index:1000;
+}
+
+.nav{
+display:flex;justify-content:space-between;padding:15px 8%;
+}
+
+.nav a{color:#aaa;margin-left:20px;text-decoration:none;}
+.nav a:hover{color:#fff;}
+
+/* TYPOGRAPHY */
+h1{font-weight:700;letter-spacing:-1px;line-height:1.2;}
+h2{font-weight:600;}
+p{font-weight:300;color:#aaa;}
+
+.bold{font-weight:700;color:#fff;}
+.light{font-weight:300;color:#aaa;}
+.highlight{font-weight:600;color:#fff;}
+
+.hero{
+height:100vh;display:flex;align-items:center;justify-content:center;
+text-align:center;padding:0 20px;
+}
+
+.hero h1{font-size:clamp(32px,6vw,58px);}
+.hero p{margin:20px auto;max-width:500px;}
+
+.btn{
+padding:14px 28px;border-radius:30px;background:#fff;color:#000;
+text-decoration:none;font-weight:600;display:inline-block;margin-top:10px;
+}
+
+.section{
+padding:100px 8%;opacity:0;transform:translateY(60px);
+transition:1s;
+}
+.section.show{opacity:1;transform:translateY(0);}
+
+h2{text-align:center;margin-bottom:40px;}
+
+.grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+/* ✅ FIXED IMAGE (NO CROP) */
+.card img{
+width:100%;
+height:auto;
+aspect-ratio:1/1;
+object-fit:contain;
+background:#111;
+border-radius:16px;
+transition:0.5s;
+}
+
+.card:hover img{transform:scale(1.08);}
+
+.service{
+background:#111;padding:25px;border-radius:16px;text-align:center;
+}
+
+.price-box{
+background:#111;padding:25px;border-radius:16px;text-align:center;
+position:relative;
+}
+.badge{
+position:absolute;top:-10px;right:-10px;background:#fff;color:#000;
+padding:5px 10px;border-radius:20px;font-size:12px;
+}
+
+/* TESTIMONIAL */
+.testimonial-scroll{overflow:hidden;margin-top:40px;}
+.testimonial-track{
+display:flex;gap:20px;animation:scroll 20s linear infinite;
+}
+.testimonial{
+background:#111;padding:20px;border-radius:16px;min-width:250px;
+}
+@keyframes scroll{
+0%{transform:translateX(0);}
+100%{transform:translateX(-50%);}
+}
+
+/* FORM */
+input,select{
+width:100%;padding:14px;margin:10px 0;border:none;border-radius:10px;
+}
+button{
+width:100%;padding:15px;background:#fff;color:#000;border:none;
+border-radius:10px;font-weight:600;cursor:pointer;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;bottom:20px;right:20px;background:#25D366;
+color:#000;padding:15px;border-radius:50px;text-decoration:none;
+}
+
+@media(max-width:600px){
+.section{padding:70px 5%;}
+.hero h1{font-size:30px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+<div><strong>Md creative3D</strong></div>
+<div>
+<a href="#work">Work</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Order</a>
+</div>
+</div>
+</header>
+
+<section class="hero">
+<div>
+<h1>
+Turn Your <span class="highlight">Photo</span> Into a 
+<span class="bold">Premium 3D Memory</span>
+</h1>
+
+<p class="light">
+Handcrafted miniature statues designed with precision, emotion, and realism
+</p>
+
+<a href="#contact" class="btn">Get <span class="bold">Your Preview</span></a>
+
+<p style="margin-top:15px;">Limited orders accepted per week</p>
+</div>
+</section>
+
+<section class="section">
+<h2><span class="light">About</span> <span class="bold">STATURE 3D</span></h2>
+<p style="max-width:700px;margin:auto;text-align:center;">
+We transform your personal photos into premium handcrafted 3D miniatures. 
+Each piece is designed with attention to detail, emotion, and realism — making it a perfect lifelong memory.
+</p>
+</section>
+
+<section id="work" class="section">
+<h2><span class="light">Real</span> <span class="bold">Customer Creations</span></h2>
+
+<div class="grid">
+<div class="card"><img src="miniature-1.jpg"></div>
+<div class="card"><img src="miniature-2.jpg"></div>
+<div class="card"><img src="miniature-3.jpg"></div>
+<div class="card"><img src="miniature-4.jpg"></div>
+<div class="card"><img src="miniature-5.jpg"></div>
+<div class="card"><img src="miniature-6.jpg"></div>
+<div class="card"><img src="miniature-7.jpg"></div>
+<div class="card"><img src="miniature-8.jpg"></div>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Trusted Across India</h2>
+
+<div class="grid">
+<div class="service">500+ Orders Delivered</div>
+<div class="service">Pan India Delivery</div>
+<div class="service">Preview Before Payment</div>
+</div>
+</section>
+
+<section class="section">
+<h2>How We Work</h2>
+
+<div class="grid">
+<div class="service">Share Your Photo</div>
+<div class="service">Get Preview</div>
+<div class="service">Approve Design</div>
+<div class="service">Production</div>
+<div class="service">Delivery</div>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Customer Reviews</h2>
+
+<div class="testimonial-scroll">
+<div class="testimonial-track">
+
+<div class="testimonial">Amazing quality 🔥</div>
+<div class="testimonial">Best gift ever ❤️</div>
+<div class="testimonial">Loved it 😍</div>
+<div class="testimonial">Highly recommended 👍</div>
+<div class="testimonial">Worth every rupee 💯</div>
+
+<div class="testimonial">Amazing quality 🔥</div>
+<div class="testimonial">Best gift ever ❤️</div>
+
+</div>
+</div>
+
+</section>
+
+<section id="pricing" class="section">
+<h2>
+<span class="light">Choose Your</span> 
+<span class="bold">Custom Miniature</span>
+</h2>
+
+<div class="grid">
+
+<div class="price-box">
+<h3>8 Inch</h3>
+<p>Single ₹699</p>
+<p>Couple ₹899</p>
+<p>Family ₹1099</p>
+</div>
+
+<div class="price-box">
+<div class="badge">Most Popular</div>
+<h3>12 Inch</h3>
+<p>Single ₹999</p>
+<p>Couple ₹1099</p>
+<p>Family ₹1299</p>
+</div>
+
+<div class="price-box">
+<h3>16 Inch</h3>
+<p>Single ₹1199</p>
+<p>Couple ₹1399</p>
+<p>Family ₹1599</p>
+</div>
+
+<div class="price-box">
+<h3>20 Inch</h3>
+<p>Single ₹1899</p>
+<p>Couple ₹1999</p>
+<p>Family ₹2399</p>
+</div>
+
+</div>
+
+<p style="text-align:center;margin-top:20px;">
+50% advance after preview approval | Secure process
+</p>
+
+<div style="text-align:center;margin-top:30px;">
+<a href="#contact" class="btn">Get Your Preview</a>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Booking & Payment</h2>
+
+<p style="max-width:700px;margin:auto;text-align:center;">
+We first share a preview of your design. After your approval, we take 50% advance and begin production. 
+Remaining payment is collected at delivery.
+</p>
+
+</section>
+
+<section id="contact" class="section">
+<h2>Start Your Order</h2>
+
+<input id="name" placeholder="Your Name">
+<input id="city" placeholder="City">
+
+<select id="type">
+<option>Select Type</option>
+<option>Single</option>
+<option>Couple</option>
+<option>Family</option>
+</select>
+
+<select id="size">
+<option>Select Size</option>
+<option>8 inch</option>
+<option>12 inch</option>
+<option>16 inch</option>
+<option>20 inch</option>
+</select>
+
+<button onclick="send()">Proceed to WhatsApp</button>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/917404119029">Chat</a>
+
+<script>
+const sections=document.querySelectorAll(".section");
+
+window.addEventListener("scroll",()=>{
+sections.forEach(sec=>{
+if(sec.getBoundingClientRect().top<window.innerHeight-100){
+sec.classList.add("show");
+}
+});
+});
+
+function send(){
+let n=document.getElementById("name").value;
+let c=document.getElementById("city").value;
+let t=document.getElementById("type").value;
+let s=document.getElementById("size").value;
+
+if(!n||!c||t==="Select Type"||s==="Select Size"){
+alert("Fill all details");
+return;
+}
+
+let msg=`Order:%0AName:${n}%0ACity:${c}%0AType:${t}%0ASize:${s}`;
+window.open(`https://wa.me/917404119029?text=${msg}`,'_blank');
+}
+</script>
+
+</body>
+       </html>
